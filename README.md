@@ -49,8 +49,7 @@ https://github.com/kevinblumer25/automatiza-o-de-planilha
 - Desenvolver projetos end-to-end  
 
 ## Contato
-- Email: seuemail@email.com  
-- LinkedIn: (adicione aqui)  
+- Email: kevin.a.o.blumer2020@gmail.com
 
 ## Diferencial
 Tenho foco em aprendizado prático e estou constantemente criando projetos para evoluir minhas habilidades em análise de dados.
