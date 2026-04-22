@@ -40,7 +40,7 @@ Destaques:
 - Aplicação prática de manipulação de dados  
 
 Link:
-https://github.com/kevinblumer25/automatiza-o-de-planilha
+https://github.com/kevinblumer25/spreadsheet-automation
 
 ## Próximos passos
 - Criar projetos com análise exploratória completa (EDA)  
