@@ -1,14 +1,14 @@
 # Kevin | Analista de Dados em Formação
 
 ## Sobre mim
-Sou estudante de Ciência de Dados com foco em iniciar minha carreira como Analista de Dados Júnior.
+Sou estudante de Ciência de Dados com foco em iniciar minha carreira como Estagiário em Dados.
 
 Tenho interesse em transformar dados em insights que apoiem decisões, utilizando Python e ferramentas de análise. Estou em constante evolução, desenvolvendo projetos práticos para ganhar experiência real na área.
 
 ## Objetivo profissional
-Busco minha primeira oportunidade como Analista de Dados Júnior, onde eu possa:
+Busco minha primeira oportunidade como Estagiário em Dados, onde eu possa:
 - Aplicar meus conhecimentos em análise de dados  
-- Aprender com profissionais experientes  
+- Aprender com profissionais experientes 
 - Crescer dentro da área de tecnologia  
 
 ## Formação
@@ -28,7 +28,9 @@ Busco minha primeira oportunidade como Analista de Dados Júnior, onde eu possa:
 - NumPy  
 - Scikit-learn (básico)  
 - Excel  
-- Git / GitHub  
+- Git / GitHub
+- MySQL
+- SQL Server
 
 ## Projetos
 ### Automação de Planilhas
