@@ -33,15 +33,38 @@ Busco minha primeira oportunidade como Estagiário em Dados, onde eu possa:
 - SQL Server
 
 ## Projetos
-### Automação de Planilhas
-Automação de tarefas repetitivas em planilhas utilizando Python, com foco em ganho de produtividade.
+
+### 1. Brazil Cloth
+Projeto em desenvolvimento com foco em análise, limpeza e organização de dados. A ideia é construir uma base sólida de ETL e preparação de dados, preparando o projeto para futuras etapas de EDA e dashboards.
 
 Destaques:
-- Redução de tarefas manuais  
-- Uso de scripts para otimização de processos  
-- Aplicação prática de manipulação de dados  
+- Estrutura inicial de ETL
+- Organização e tratamento de dados
+- Preparação para análise exploratória futura
+- Desenvolvimento contínuo com foco em aprendizado prático
 
-Link:
+Localização:
+[Projeto 1 - Brazil Cloth](Projeto%201%20-%20Brazil%20Cloth/)
+
+README do projeto:
+[README.md](Projeto%201%20-%20Brazil%20Cloth/README.md)
+
+Link do repositório:
+https://github.com/kevinblumer25/Brazil_Clothing_Analisys
+
+### 2. Automação de Planilhas
+Automação de tarefas repetitivas em planilhas utilizando Python, com foco em ganho de produtividade e redução de esforço manual.
+
+Destaques:
+- Geração e processamento de arquivos Excel
+- Criação de abas e formatação automática
+- Interface gráfica para execução mais simples
+- Uso de scripts para otimização de processos
+
+Localização:
+[Projeto para automação de planilha](Projeto%20para%20automa%C3%A7%C3%A3o%20de%20planilha/)
+
+Link do repositório:
 https://github.com/kevinblumer25/spreadsheet-automation
 
 ## Próximos passos
